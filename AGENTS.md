@@ -18,10 +18,10 @@ Single-file theme: `theme.css` + `manifest.json`. No build step.
 
 ## Deployment
 - **Source**: `GitHub/obsidian-cyberpunk-theme/theme.css`
-- **Production**: `Vault/.obsidian/themes/Cyberpunk/theme.css`
-- Obsidian reads from Vault, NOT GitHub. Edit Vault copy for testing, sync to GitHub for release.
-- The Vault copy has additional tweaks (wider line-width, spacing, blockquote decorations)
+- Test in a throwaway vault: copy `theme.css` and `manifest.json` to `.obsidian/themes/Cyberpunk/`
+- Obsidian installs from the GitHub Release whose tag equals the manifest version (bare, `1.1.1`): attach `theme.css` and `manifest.json`
 
 ## Resolved Issues
 - **v1.1.0**: Sidebar collapse/expand cumulative indentation shift. Root cause: `transition: all` on nav items caused Obsidian JS to read mid-animation `padding-inline-start` values and accumulate them. Fix: explicit transition properties only.
 - **v1.1.0**: Active nav item `border-left: 3px` caused layout shift. Fix: `box-shadow: inset 3px 0 0`.
+- **v1.1.1**: Property names no longer look like input boxes; tag and inline code colors match between reading view and live preview.
